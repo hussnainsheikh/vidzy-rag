@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+from threading import RLock
+
 from langchain_chroma import Chroma
 from langchain_core.documents import Document
 from langchain_core.embeddings import Embeddings
@@ -15,6 +17,7 @@ class VectorStoreManager:
         self.embeddings = embeddings
         settings.chroma_path.mkdir(parents=True, exist_ok=True)
         self._stores: dict[str, Chroma] = {}
+        self._open_lock = RLock()
 
     def collection_name(self, scope: str) -> str:
         if scope == "public":
@@ -24,14 +27,16 @@ class VectorStoreManager:
         raise ValueError(f"unsupported collection scope: {scope}")
 
     def get_store(self, scope: str) -> Chroma:
-        if scope not in self._stores:
-            self._stores[scope] = Chroma(
-                collection_name=self.collection_name(scope),
-                embedding_function=self.embeddings,
-                persist_directory=str(self.settings.chroma_path),
-                collection_metadata={"hnsw:space": "cosine"},
-            )
-        return self._stores[scope]
+        # Opening the same database from two threads at once can fail.
+        with self._open_lock:
+            if scope not in self._stores:
+                self._stores[scope] = Chroma(
+                    collection_name=self.collection_name(scope),
+                    embedding_function=self.embeddings,
+                    persist_directory=str(self.settings.chroma_path),
+                    collection_metadata={"hnsw:space": "cosine"},
+                )
+            return self._stores[scope]
 
     def reset_collection(self, scope: str) -> Chroma:
         store = self.get_store(scope)

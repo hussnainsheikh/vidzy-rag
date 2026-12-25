@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import logging
 import secrets
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Request
@@ -12,7 +14,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from api.app.config import Settings, get_settings
-from api.app.dependencies import get_rag_service, get_retrieval_service, get_store_manager
+from api.app.dependencies import get_rag_service, get_retrieval_service, get_store_manager, warm_up
 from api.app.models.schemas import (
     ChatRequest,
     ChatResponse,
@@ -62,9 +64,25 @@ def _source(item: ScoredDocument, public: bool) -> Source:
     )
 
 
-def create_app(settings: Settings | None = None) -> FastAPI:
+@asynccontextmanager
+async def _warm_lifespan(_: FastAPI) -> AsyncIterator[None]:
+    try:
+        warm_up()
+    except Exception:
+        # Keep serving: the next request tries the load again, and /api/health
+        # shows the problem until it succeeds.
+        logger.exception("Warm-up failed; the first request will retry it")
+    yield
+
+
+def create_app(settings: Settings | None = None, *, warm: bool = False) -> FastAPI:
     settings = settings or get_settings()
-    app = FastAPI(title=settings.app_name, version="0.1.0", docs_url="/api/docs" if settings.app_env != "production" else None)
+    app = FastAPI(
+        title=settings.app_name,
+        version="0.1.0",
+        docs_url="/api/docs" if settings.app_env != "production" else None,
+        lifespan=_warm_lifespan if warm else None,
+    )
     app.state.settings = settings
     app.add_middleware(
         CORSMiddleware,
@@ -149,4 +167,4 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     return app
 
 
-app = create_app()
+app = create_app(warm=True)
