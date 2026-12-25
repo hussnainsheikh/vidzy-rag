@@ -1,26 +1,25 @@
 # Vidzy Product Overview
 
-Vidzy is a video engagement product for configuring externally hosted videos, publishing them through a Vidzy player, and measuring viewer interactions. The implemented dashboard manages videos, reusable engagement elements, branding, leads, and analytics.
+Vidzy is a video player built for marketing. You keep your video on YouTube, Vimeo or your own MP4 hosting, add it to Vidzy by its link, and put the Vidzy player on your website with one embed code. The player carries your branding, shows calls-to-action, popups and lead forms at the moments you choose, and measures how viewers watch and respond.
 
 ## Video sources and publishing
 
-Users create a Vidzy video from a YouTube URL, Vimeo URL, or direct media URL. The dashboard auto-detects the provider from the URL, while the backend stores the title, source, provider, duration, player configuration, and optional thumbnail.
+A Vidzy video is created from a YouTube link, a Vimeo link, or a direct link to an MP4 file. Vidzy does not host or upload video files; the video plays from where it is hosted. Wistia-hosted videos are not supported.
 
-Each saved video receives a direct Vidzy URL and copyable iframe markup. A video can also use a custom domain after that domain is configured, verified, and active on an eligible plan.
+Each saved video has a Direct Link to share and an Embed Code to paste into any site that accepts HTML embeds, including WordPress, Webflow and ClickFunnels. The embed code scales with the page. A video can also be set to 16:9, 9:16, 1:1 or 4:5.
 
 ## Engagement and conversion
 
-Vidzy supports reusable calls-to-action, popups, and lead-capture gates. Each item has a default playback timestamp and can be assigned to multiple videos with a per-video timestamp override.
+Calls-to-action (Button, Link or Image), popups (CTA, Announcement or Offer) and lead forms are made once and added to any number of videos, each at its own second. A CTA or popup can hide itself after a set time. A lead form pauses the video, collects an email and optional name, phone and custom field, and can send each new lead to a webhook URL.
 
-Calls-to-action can open a destination URL. Popups can show announcements, offers, or a CTA. Lead gates can pause playback, collect configured fields, and resume after completion.
+## Appearance
 
-## Appearance and access
+Branding presets set a template (Minimal, Modern or Bold), two colours, the control bar fill, the play button style and the CTA button style. A video can also have a custom thumbnail, a logo watermark, image overlays, a live preview loop before play, captions and chapters.
 
-Branding presets control player colors, play-button design, control-bar styling, and CTA treatment. Individual videos can also use a custom thumbnail, logo watermark, and scheduled or always-visible image overlays.
+## Testing and playlists
 
-Videos can be password protected. The public player requests and verifies the password before rendering the media.
+An A/B test shows one of two videos from one embed code and compares how viewers respond. A playlist puts several videos in one player with one embed code, and its course options track each viewer's progress.
 
 ## Measurement
 
-The player records impressions, views, plays, pauses, seeks, buffering, completions, CTA clicks, and lead-capture activity where the relevant provider emits those events. The dashboard provides per-video and account-level summaries, timestamp-bucket heatmaps, replay-hotspot calculations, and lead management.
-
+Each video's analytics page shows views, unique viewers, average watch, completions, CTA clicks and leads, with viewer retention, rewatched and busiest moments, an engagement heatmap, clicks per CTA, top sites and devices. Watch time, retention and unique viewers are measured from what each viewing actually played, from 22 December 2026. Leads can be searched, filtered, deleted and exported as CSV, Excel or PDF.

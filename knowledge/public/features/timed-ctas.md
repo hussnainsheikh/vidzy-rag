@@ -1,20 +1,23 @@
 # Timed Calls-to-Action
 
-Vidzy supports reusable calls-to-action that appear over selected videos at configured playback times.
+A CTA is a button, a text link or a clickable image that appears over the video at a chosen second. CTAs live under CTAs in the sidebar, or can be made with New on a video's Engagement tab, and can be added to any number of videos.
 
 ## CTA types
 
-The dashboard offers button, text-link, and image CTA types. Button and link CTAs use a label and destination URL. An image CTA uses an uploaded image as the clickable surface.
+The types are Button, Link and Image. Button and Link CTAs have a title and a Destination URL. A Button CTA can also carry an image and a short "Message (optional)", such as "$34 · Free shipping", to show a product card; the price is text you type, and Vidzy does not connect to a store. An Image CTA makes the uploaded image the clickable surface. In the player, the button takes the colours of the video's branding preset.
 
-## Timing and assignment
+## Timing
 
-Each CTA has a default timestamp. It can be assigned to multiple videos, and each assignment can override that timestamp. A CTA fires when playback reaches its scheduled time; seeking backward resets its trigger so it may appear again.
+Set the Default Timestamp (seconds); each video can show the CTA at its own second ("Show at"). "Hide after (seconds, optional)" sets how long the CTA stays on screen, counted in video time, so it waits while the video is paused. Leave it empty to keep the CTA until the viewer closes it. If the viewer goes back into that part of the video, the CTA shows again.
 
-## Viewer behavior
+## Where the link opens
 
-Viewers may dismiss a CTA. Clicking it records a `cta_click` event, opens its configured URL in a new tab with opener isolation, and dismisses the CTA. Although the dashboard stores a link-target choice, the current player always opens CTA links in a new tab.
+Link Target is New Tab or Same Tab. Same Tab opens the link in the page the video is on; if that page does not allow it, the link opens in a new tab instead.
 
-## Images
+## UTM tags
 
-CTA image uploads accept JPEG, PNG, WebP, or GIF through the backend and are limited to 5 MB. The full displayed image is clickable.
+"Add UTM tags" adds utm_source=vidzy and utm_medium=video to the link when a viewer clicks, with the video's title as utm_campaign and the CTA's name as utm_content, so your own analytics can show which video sent each visitor. Tags already in the link are kept, and only web links (http or https) are tagged. Vidzy doesn't show a UTM report itself. Popups have the same switch.
 
+## Clicks
+
+A video's analytics page shows CTA Clicks and Clicks per CTA: each CTA's clicks and the share of views that clicked it. Several clicks in one viewing count once.

@@ -1,23 +1,24 @@
 # Video Publishing Workflow
 
-## Create a video
+## Add a video
 
-1. Enter a title and a YouTube, Vimeo, or direct media URL.
-2. Confirm or enter the duration in seconds; duration supports timeline and analytics calculations.
-3. Choose autoplay, loop, and Full View settings.
-4. Optionally upload a thumbnail and video-specific logo.
-5. Select a branding preset and configure image overlays.
-6. Assign existing CTAs, lead gates, and popups, setting a timestamp for each.
-7. Optionally enable password protection and provide a password.
+1. Open Videos and click Add Video.
+2. On the Source tab, enter a title and paste the YouTube, Vimeo or MP4 link in Source URL. Add tags if you want them.
+3. Upload a Custom Thumbnail and choose the Playback Options: Autoplay, Loop, Full View, Live preview and Aspect ratio.
+4. Add Chapters and Captions if the video needs them.
+5. On the Appearance tab, choose a Branding Preset, and add a Logo Watermark or Image Overlays.
+6. On the Engagement tab, tick the CTAs, lead forms and popups to show and set the second for each, or click New to make one.
+7. On the Security tab, turn on Enable Password if viewers need a password.
 8. Save the video.
 
-The backend validates that assigned engagement resources belong to the same user. On creation it also enforces the user's video-count limit and queues email-preview generation.
+## Put it on your site
 
-## Publish or share
+Open the saved video's Embed tab and click "Copy embed code", then paste it into your page. The same tab has the Direct Link, "Search engine data (optional)" for the same page, and the Email Preview card for emails. If a custom domain is set up and active, your links use it.
 
-After saving, use the Embed tab to copy the direct link or iframe code. If an eligible custom domain is configured and active, links use it; otherwise they use the configured default embed origin.
+## Change a video
 
-## Update a video
+Every setting can be changed later in the same editor. A change shows on your page without a new embed code, except the aspect ratio: after changing it, paste the new code where the video is already embedded. Changing the source link, the thumbnail or the branding preset remakes the email preview GIF.
 
-The edit workflow can change the source, title, duration, playback settings, branding, overlays, assignments, thumbnail, logo, or password setting. Changing the source URL queues a replacement preview GIF.
+## Try before you publish
 
+The Videos page's "Add sample video" adds a ready-made example with a template, a button and a lead form. Use a video's preview in the dashboard to try it; a lead you send from the preview is saved with a Preview label.

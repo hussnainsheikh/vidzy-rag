@@ -38,8 +38,10 @@ def test_chat_retrieval_details_are_public_safe(client):
     assert response.status_code == 200
     body = response.json()
     assert body["answer"] == (
-        "Yes. Vidzy lets you show a CTA at a configured point during video playback, "
-        "and the timing can be customized for individual videos."
+        "Yes. Create a CTA (CTAs in the sidebar, or New on a video's Engagement tab), "
+        "set its Default Timestamp (seconds), and add it to your videos; each video can "
+        "show it at its own second. It stays until the viewer closes it, unless you set "
+        "\"Hide after\"."
     )
     assert body["sources"][0]["category"] == "cta"
     detail = body["retrieval_details"][0]

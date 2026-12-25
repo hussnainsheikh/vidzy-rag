@@ -1,18 +1,25 @@
 # Conversion Workflows
 
-## Reusable engagement assets
+## Reusable CTAs, lead forms and popups
 
-Create a CTA, popup, or lead-capture gate once, assign it to selected videos, and specify a default timestamp. Each video assignment may override the default without changing the reusable asset.
+Make a CTA, lead form or popup once, under CTAs, Lead Capture or Popups, or with New on a video's Engagement tab. Give it a default second, and add it to the videos that should show it. Each video can show it at its own second without changing the item itself.
 
 ## CTA flow
 
-At the scheduled playback time, the CTA appears. The viewer can dismiss it or click it. Clicking records a CTA event, opens the destination, and removes that CTA from the current display.
+At its second, the CTA appears over the video. The viewer can close it or click it; a click opens the link in a new tab, or in the same page when Link Target is Same Tab, and is counted in the video's CTA clicks. With "Hide after" set, the CTA leaves by itself after that much video time.
 
 ## Popup flow
 
-At the scheduled time, a popup appears. The viewer may close it; CTA-style popups can open a configured destination.
+At its second, the popup appears while the video keeps playing. The viewer closes it with ×, and it stays closed for that browser session. A CTA popup's button opens its link in a new tab, and any popup can offer a discount code to copy. With "Hide after" set, the popup closes by itself.
 
 ## Lead flow
 
-At the scheduled time, playback pauses and the gate appears. Required fields are validated in the player. A successful submission records the lead and resumes playback if it was previously playing. When no field is required, skipping records a skipped lead-capture event but does not create a lead record.
+At its second, the video pauses and the lead form appears. If anything is required, the viewer fills it in; if nothing is required, they can Skip. After a submit or a skip, the video plays on. The lead appears on the Leads page, can be emailed to you ("Email me when a new lead comes in") and can be sent to a webhook URL.
 
+## Test what works better
+
+To compare two versions, such as two openings or two CTAs, duplicate the video, change the copy, and create an A/B test with both. Put the test's embed code on your page, read "What the numbers say", and end the test by keeping the version you prefer.
+
+## Courses
+
+Put the lessons in a playlist and turn on its Course options: watch in order, one lead form or one password for the whole playlist, and a message when every video is finished.

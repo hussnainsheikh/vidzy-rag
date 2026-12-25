@@ -22,5 +22,37 @@
 {"id":"no-mobile-app","query":"Where can I download the Vidzy iPhone app?","kind":"no_answer","expected_question_ids":[],"should_answer":false}
 {"id":"no-livestream","query":"Can Vidzy host a live webinar stream?","kind":"no_answer","expected_question_ids":[],"should_answer":false}
 {"id":"no-ai-avatar","query":"Can it create an AI avatar from my script?","kind":"no_answer","expected_question_ids":[],"should_answer":false}
-{"id":"no-transcription","query":"Does Vidzy generate subtitles and transcripts automatically?","kind":"no_answer","expected_question_ids":[],"should_answer":false}
+{"id":"term-auto-subtitles","query":"Does Vidzy generate subtitles and transcripts automatically?","kind":"terminology","expected_question_ids":["faq-captions"],"should_answer":true}
 {"id":"no-slack","query":"Does the product send engagement alerts to Slack?","kind":"no_answer","expected_question_ids":[],"should_answer":false}
+{"id":"exact-ab","query":"Can I A/B test my videos?","kind":"exact","expected_question_ids":["faq-ab-test"],"should_answer":true}
+{"id":"exact-playlist","query":"Can I put several videos in one player?","kind":"exact","expected_question_ids":["faq-playlist"],"should_answer":true}
+{"id":"exact-captions","query":"Can I add captions or subtitles to a video?","kind":"exact","expected_question_ids":["faq-captions"],"should_answer":true}
+{"id":"exact-chapters","query":"Can I add chapters to a video?","kind":"exact","expected_question_ids":["faq-chapters"],"should_answer":true}
+{"id":"exact-webhook","query":"Can I send leads to another app automatically?","kind":"exact","expected_question_ids":["faq-lead-webhook"],"should_answer":true}
+{"id":"exact-sign-out","query":"How do I sign out of Vidzy on other devices?","kind":"exact","expected_question_ids":["faq-sign-out-devices"],"should_answer":true}
+{"id":"exact-page-analytics","query":"What analytics does Vidzy provide?","kind":"exact","expected_question_ids":["faq-analytics-events"],"should_answer":true}
+{"id":"para-ab","query":"I want to find out which of two intros keeps people watching longer","kind":"paraphrase","expected_question_ids":["faq-ab-test","faq-ab-test-results"],"should_answer":true}
+{"id":"para-ab-auto","query":"Will Vidzy switch everyone to the better version on its own?","kind":"paraphrase","expected_question_ids":["faq-ab-test-results","faq-ab-test-end"],"should_answer":true}
+{"id":"para-course","query":"Can I sell an online course where lessons unlock one after another?","kind":"paraphrase","expected_question_ids":["faq-playlist-course"],"should_answer":true}
+{"id":"para-subtitles","query":"My viewers watch on mute, can they read along with what I say?","kind":"paraphrase","expected_question_ids":["faq-captions","faq-captions-on-start"],"should_answer":true}
+{"id":"para-chapters","query":"Can people skip straight to the pricing section of my demo video?","kind":"paraphrase","expected_question_ids":["faq-chapters"],"should_answer":true}
+{"id":"para-webhook","query":"When someone fills in the form, can it ping my own server right away?","kind":"paraphrase","expected_question_ids":["faq-lead-webhook"],"should_answer":true}
+{"id":"para-speed","query":"Can my audience watch faster than normal?","kind":"paraphrase","expected_question_ids":["faq-playback-speed"],"should_answer":true}
+{"id":"para-resume","query":"If someone leaves halfway, can they pick up where they left off next time?","kind":"paraphrase","expected_question_ids":["faq-resume-playback"],"should_answer":true}
+{"id":"para-hide-cta","query":"I want my button to vanish after ten seconds","kind":"paraphrase","expected_question_ids":["faq-cta-hide-after"],"should_answer":true}
+{"id":"para-lead-email","query":"Can I get notified in my inbox each time someone signs up through the video?","kind":"paraphrase","expected_question_ids":["faq-new-lead-email"],"should_answer":true}
+{"id":"para-dropoff","query":"At which point do most people stop watching my video?","kind":"paraphrase","expected_question_ids":["faq-retention"],"should_answer":true}
+{"id":"para-mobile-embed","query":"Will the embedded player fit on a phone screen?","kind":"paraphrase","expected_question_ids":["faq-embed-responsive"],"should_answer":true}
+{"id":"para-password-reset","query":"I can't remember my login password","kind":"paraphrase","expected_question_ids":["faq-forgot-password"],"should_answer":true}
+{"id":"para-unique","query":"Does one person watching three times count as three views?","kind":"paraphrase","expected_question_ids":["faq-unique-viewers"],"should_answer":true}
+{"id":"para-vertical","query":"Can I embed a vertical video like a reel?","kind":"paraphrase","expected_question_ids":["faq-aspect-ratio"],"should_answer":true}
+{"id":"para-utm","query":"Can my store's analytics tell which video a buyer came from?","kind":"paraphrase","expected_question_ids":["faq-utm-tags"],"should_answer":true}
+{"id":"para-zapier","query":"Is there a native Zapier app for Vidzy?","kind":"paraphrase","expected_question_ids":["faq-crm-integration","faq-lead-webhook"],"should_answer":true}
+{"id":"para-delete-test-leads","query":"How do I get rid of the test leads I created myself?","kind":"paraphrase","expected_question_ids":["faq-preview-leads","faq-delete-leads"],"should_answer":true}
+{"id":"term-split-test","query":"Does Vidzy do split testing?","kind":"terminology","expected_question_ids":["faq-ab-test"],"should_answer":true}
+{"id":"term-drip","query":"Do you support drip content for courses?","kind":"terminology","expected_question_ids":["faq-playlist-course"],"should_answer":true}
+{"id":"term-srt","query":"Can I attach an SRT file?","kind":"terminology","expected_question_ids":["faq-captions"],"should_answer":true}
+{"id":"term-skin","query":"Can I change the player skin?","kind":"terminology","expected_question_ids":["faq-branding-options"],"should_answer":true}
+{"id":"ambiguous-leads","query":"Tell me about leads","kind":"ambiguous","expected_question_ids":["faq-lead-fields","faq-export-leads","faq-new-lead-email","faq-filter-leads"],"should_answer":false}
+{"id":"no-dubbing","query":"Can Vidzy dub my video into another language?","kind":"no_answer","expected_question_ids":[],"should_answer":false}
+{"id":"para-certificate","query":"Does Vidzy issue course completion certificates?","kind":"paraphrase","expected_question_ids":["faq-playlist-course"],"should_answer":true}
