@@ -14,7 +14,7 @@ Calls-to-action (Button, Link or Image), popups (CTA, Announcement or Offer) and
 
 ## Appearance
 
-Branding presets set a template (Minimal, Modern or Bold), two colours, the control bar fill, the play button style and the CTA button style. A video can also have a custom thumbnail, a logo watermark, image overlays, a live preview loop before play, captions and chapters.
+Branding presets set a template (Minimal, Modern or Bold), two colours, the control bar's colour, fill and skin, the play button style and the CTA button style. A video can also have a custom thumbnail, a logo watermark, image overlays, a live preview loop before play, captions and chapters.
 
 ## Testing and playlists
 

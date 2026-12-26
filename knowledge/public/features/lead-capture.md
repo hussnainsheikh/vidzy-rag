@@ -8,7 +8,7 @@ Every form asks for an email address. You can also show a name field ("Show name
 
 ## Required and skippable forms
 
-The video pauses while the form is on screen. If anything on the form is required, the viewer has to fill it in to keep watching. If nothing is required, the form shows Skip. Once the viewer submits or skips, the video plays on from there. A submitted or skipped form is not shown again on that video in the same browser tab.
+The video pauses while the form is on screen. If anything on the form is required, the viewer has to fill it in to keep watching. If nothing is required, the form shows Skip. Once the viewer submits or skips, the video plays on from there. A form at second 0 comes up before the video starts: the viewer answers it, then presses play. On a video with Autoplay, set the form to second 1 or later, because a form at second 0 doesn't stop that video: it plays on without sound behind the form. A submitted or skipped form is not shown again on that video in the same browser tab.
 
 ## Look
 

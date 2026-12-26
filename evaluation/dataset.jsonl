@@ -34,7 +34,7 @@
 {"id":"para-ab","query":"I want to find out which of two intros keeps people watching longer","kind":"paraphrase","expected_question_ids":["faq-ab-test","faq-ab-test-results"],"should_answer":true}
 {"id":"para-ab-auto","query":"Will Vidzy switch everyone to the better version on its own?","kind":"paraphrase","expected_question_ids":["faq-ab-test-results","faq-ab-test-end"],"should_answer":true}
 {"id":"para-course","query":"Can I sell an online course where lessons unlock one after another?","kind":"paraphrase","expected_question_ids":["faq-playlist-course"],"should_answer":true}
-{"id":"para-subtitles","query":"My viewers watch on mute, can they read along with what I say?","kind":"paraphrase","expected_question_ids":["faq-captions","faq-captions-on-start"],"should_answer":true}
+{"id":"para-subtitles","query":"My viewers watch on mute, can they read along with what I say?","kind":"paraphrase","expected_question_ids":["faq-watch-without-sound","faq-captions","faq-captions-on-start"],"should_answer":true}
 {"id":"para-chapters","query":"Can people skip straight to the pricing section of my demo video?","kind":"paraphrase","expected_question_ids":["faq-chapters"],"should_answer":true}
 {"id":"para-webhook","query":"When someone fills in the form, can it ping my own server right away?","kind":"paraphrase","expected_question_ids":["faq-lead-webhook"],"should_answer":true}
 {"id":"para-speed","query":"Can my audience watch faster than normal?","kind":"paraphrase","expected_question_ids":["faq-playback-speed"],"should_answer":true}
@@ -52,7 +52,17 @@
 {"id":"term-split-test","query":"Does Vidzy do split testing?","kind":"terminology","expected_question_ids":["faq-ab-test"],"should_answer":true}
 {"id":"term-drip","query":"Do you support drip content for courses?","kind":"terminology","expected_question_ids":["faq-playlist-course"],"should_answer":true}
 {"id":"term-srt","query":"Can I attach an SRT file?","kind":"terminology","expected_question_ids":["faq-captions"],"should_answer":true}
-{"id":"term-skin","query":"Can I change the player skin?","kind":"terminology","expected_question_ids":["faq-branding-options"],"should_answer":true}
+{"id":"term-skin","query":"Can I change the player skin?","kind":"terminology","expected_question_ids":["faq-control-bar-skins"],"should_answer":true}
 {"id":"ambiguous-leads","query":"Tell me about leads","kind":"ambiguous","expected_question_ids":["faq-lead-fields","faq-export-leads","faq-new-lead-email","faq-filter-leads"],"should_answer":false}
 {"id":"no-dubbing","query":"Can Vidzy dub my video into another language?","kind":"no_answer","expected_question_ids":[],"should_answer":false}
 {"id":"para-certificate","query":"Does Vidzy issue course completion certificates?","kind":"paraphrase","expected_question_ids":["faq-playlist-course"],"should_answer":true}
+{"id":"para-bar-look","query":"I want the playback controls to look different on my site","kind":"paraphrase","expected_question_ids":["faq-control-bar-skins","faq-branding-options"],"should_answer":true}
+{"id":"term-see-through","query":"Can I have a glass-like bar so people still see the footage behind it?","kind":"terminology","expected_question_ids":["faq-transparent-bar","faq-control-bar-skins"],"should_answer":true}
+{"id":"para-silent-start","query":"Nobody can hear my video when the page opens","kind":"paraphrase","expected_question_ids":["faq-autoplay-sound","faq-sound-image"],"should_answer":true}
+{"id":"para-sound-image","query":"How can I get people to switch the audio on when my video starts silently?","kind":"paraphrase","expected_question_ids":["faq-sound-image","faq-autoplay-sound"],"should_answer":true}
+{"id":"term-unmute","query":"Do you have a tap to unmute overlay?","kind":"terminology","expected_question_ids":["faq-unmute-button","faq-sound-image"],"should_answer":true}
+{"id":"para-delete-image","query":"If I remove a picture from my library, does it vanish from my videos?","kind":"paraphrase","expected_question_ids":["faq-delete-image"],"should_answer":true}
+{"id":"para-page-speed","query":"Is my website going to load more slowly with your player on it?","kind":"paraphrase","expected_question_ids":["faq-page-speed"],"should_answer":true}
+{"id":"para-new-code","query":"I picked another look for the player, do I have to swap the snippet on my website?","kind":"paraphrase","expected_question_ids":["faq-changes-live"],"should_answer":true}
+{"id":"para-tablet-volume","query":"Visitors on an iPad say they can't make the video louder","kind":"paraphrase","expected_question_ids":["faq-volume"],"should_answer":true}
+{"id":"para-undo-skin","query":"How can I go back to the normal player bar?","kind":"paraphrase","expected_question_ids":["faq-remove-skin"],"should_answer":true}

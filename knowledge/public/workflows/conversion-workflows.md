@@ -14,7 +14,7 @@ At its second, the popup appears while the video keeps playing. The viewer close
 
 ## Lead flow
 
-At its second, the video pauses and the lead form appears. If anything is required, the viewer fills it in; if nothing is required, they can Skip. After a submit or a skip, the video plays on. The lead appears on the Leads page, can be emailed to you ("Email me when a new lead comes in") and can be sent to a webhook URL.
+At its second, the video pauses and the lead form appears. If anything is required, the viewer fills it in; if nothing is required, they can Skip. After a submit or a skip, the video plays on. On a video with Autoplay, set the form to second 1 or later, so that the video stops for it. The lead appears on the Leads page, can be emailed to you ("Email me when a new lead comes in") and can be sent to a webhook URL.
 
 ## Test what works better
 

@@ -2,7 +2,7 @@
 
 ## Adding captions
 
-On the video's Source tab, under Captions, upload a caption file (.vtt or .srt) for each language. Captions work with YouTube, Vimeo and direct video links. A video can have up to 20 languages, and each file can be up to 1 MB. For a YouTube video you can instead turn on "Use YouTube's captions". Vidzy does not create captions: there is no automatic transcription and no editor for the lines.
+On the video's Source tab, under Captions, upload a caption file (.vtt or .srt) for each language. Captions work with YouTube, Vimeo and direct video links. A video can have up to 20 languages, and each file can be up to 1 MB. For a YouTube video, "Use YouTube's captions" is on from the start: while the video has no file of its own, viewers can turn on the captions YouTube has for it. Vidzy does not create captions: there is no automatic transcription and no editor for the lines.
 
 ## Captions in the player
 
@@ -18,4 +18,4 @@ On the video's Source tab, under Chapters, write one chapter per line: the start
 
 ## Chapters in the player
 
-Viewers see marks on the progress bar and a list to jump from, and the bar shows the current chapter's name (not in small players). Jumps to a chapter are not tracked in analytics.
+Viewers see marks on the progress bar and a list to jump from. Where there is room, the bar also shows the current chapter's name (not in small players, and not with a skin whose progress line is in the button row, such as Slim or Metallic). Jumps to a chapter are not tracked in analytics.

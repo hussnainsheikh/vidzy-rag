@@ -13,11 +13,11 @@
 
 ## Put it on your site
 
-Open the saved video's Embed tab and click "Copy embed code", then paste it into your page. The same tab has the Direct Link, "Search engine data (optional)" for the same page, and the Email Preview card for emails. If a custom domain is set up and active, your links use it.
+Open the saved video's Embed tab and click "Copy embed code", then paste the whole code into your page. The same tab has the Direct Link, "Search engine data (optional)" for the same page, and the Email Preview card for emails. If a custom domain is set up and active, your links use it.
 
 ## Change a video
 
-Every setting can be changed later in the same editor. A change shows on your page without a new embed code, except the aspect ratio: after changing it, paste the new code where the video is already embedded. Changing the source link, the thumbnail or the branding preset remakes the email preview GIF.
+Every setting can be changed later in the same editor. A change shows on your page without a new embed code, except the aspect ratio: after changing it, paste the new code where the video is already embedded. Changing the source link or the thumbnail, or choosing another branding preset, remakes the email preview GIF; editing a preset does not.
 
 ## Try before you publish
 

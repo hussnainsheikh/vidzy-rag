@@ -1,5 +1,26 @@
 # Retrieval Evaluation
 
+## Knowledge update, 26 December 2026
+
+Same model and thresholds. The knowledge now has 88 reviewed answers (76 before), and the dataset has 68 cases (58 before): 10 new ones about the control bar, the sound and volume, deleted images, page speed and the embed code. "Can I change the player skin?" now expects the skins answer, and "My viewers watch on mute, can they read along with what I say?" also accepts the new answer on watching without sound. Answers and phrasings were adjusted after first runs, so the figures are somewhat optimistic.
+
+| Metric | 68-case dataset | The 58 earlier cases |
+| --- | ---: | ---: |
+| Top-1 accuracy (supported questions) | 91.1% | 89.1% |
+| Recall@3 | 92.9% | 91.3% |
+| Recall@5 | 98.2% | 97.8% |
+| Supported-query response rate | 94.6% | 93.5% |
+| No-answer accuracy | 87.5% | 87.5% |
+| False-positive rate | 12.5% | 12.5% |
+| Ambiguous-query handling accuracy | 100% | 100% |
+| Median retrieval latency | 21.9 ms | 16.6 ms |
+| P95 retrieval latency | 31.7 ms | 31.1 ms |
+
+Accuracy by kind on the 68 cases: exact 100%, paraphrase 88%, terminology 92%, ambiguous 100%, out-of-domain 100%, no-answer 80%.
+
+- The one false positive is still "Can Vidzy dub my video into another language?".
+- No supported question receives a wrong direct answer. Misses outside the top three: "I want to find out which of two intros keeps people watching longer", "Can people skip straight to the pricing section of my demo video?", "Is there a native Zapier app for Vidzy?" and "Does Vidzy do split testing?".
+
 ## Knowledge update, 24 December 2026
 
 Same model and thresholds as the baseline below. The knowledge now has 76 reviewed answers (39 before), and the dataset has 58 cases (26 before): the original 26, with the subtitles question now expecting the captions answer, plus 32 new cases for the features added since September. Some alternative phrasings were added to answers after a first run showed misses (then 8 of the 46 supported questions got no answer, now 4), so the paraphrase figures are somewhat optimistic.

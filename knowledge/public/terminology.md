@@ -10,7 +10,11 @@ The Vidzy player is what viewers see on your page. It plays the video from its h
 
 ## Branding preset
 
-A reusable look for the player: a template (Minimal, Modern or Bold), a Primary Color, a Secondary Color, a control bar fill, a play button style and a CTA button style. Each video picks one preset.
+A reusable look for the player: a template (Minimal, Modern or Bold), a Primary Color, a Secondary Color, the control bar's colour, fill and skin, a play button style and a CTA button style. Each video picks one preset.
+
+## Skin
+
+A ready-made look for the player's control bar, picked in a branding preset under Control Bar. It changes the bar's buttons, volume control, progress line and time, not your colours.
 
 ## Template
 

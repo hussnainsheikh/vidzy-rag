@@ -15,7 +15,7 @@ Create a playlist, add your videos in the order you want and copy its embed code
 - "Password for the whole playlist": viewers type it once to see the list.
 - "When every video is finished, show this message", with an optional button to a link.
 
-Progress lives in the viewer's browser, so another device or a cleared browser starts again. Watching in order guides viewers; it is not a lock or access control. The playlist password protects the list, not a video that is also embedded on its own. There are no certificates, and no viewer accounts.
+Progress lives in the viewer's browser, so another device or a cleared browser starts again. Watching in order guides viewers; it is not a lock or access control. The playlist password protects the list, not a video that is also embedded on its own. There are no certificates, no viewer accounts and no checkout: Vidzy doesn't take payments from your viewers.
 
 ## Playlist analytics
 

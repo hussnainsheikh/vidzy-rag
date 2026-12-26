@@ -22,7 +22,7 @@ A test compares two whole videos; there is no test of one setting inside a video
 
 ## Playlists and courses
 
-Course progress is kept in the viewer's browser, so another device starts again. "Viewers watch in order" guides viewers but is not a lock. There are no certificates and no viewer accounts.
+Course progress is kept in the viewer's browser, so another device starts again. "Viewers watch in order" guides viewers but is not a lock. There are no certificates, no viewer accounts and no checkout for viewers.
 
 ## Captions and chapters
 
@@ -34,12 +34,12 @@ Resume is kept in the viewer's browser for 30 days and cannot be turned off for 
 
 ## Playback options
 
-Autoplay always starts muted and is ignored inside playlists. Loop may not restart YouTube videos, because the player stops a YouTube video at its end to hide YouTube's suggestions. Full View doesn't change the player's size.
+A video with Autoplay always starts without sound; a click on the video or on its Mute button turns the sound on. A browser can also refuse to start a video by itself; then the viewer presses play. On a video with Autoplay, a lead form at second 0 doesn't stop the video, so set the form to second 1 or later. Autoplay is ignored inside playlists. Loop may not restart YouTube videos, because the player stops a YouTube video at its end to hide YouTube's suggestions. Full View doesn't change the player's size.
 
 ## Older embed codes
 
-Embed codes copied before 14 December 2026 keep a fixed size. After changing a video's aspect ratio, paste the new embed code where the video is already embedded.
+Embed codes copied before 23 December 2026 keep a fixed size. After changing a video's aspect ratio, paste the new embed code where the video is already embedded.
 
 ## Email previews
 
-An HTML snippet in an email that was already sent does not change when the preview GIF is remade. Vidzy does not report email opens or clicks.
+The preview GIF is not remade when you edit a branding preset; click Regenerate on the video. Each time it is remade, the old GIF is deleted: reload the page and copy the HTML snippet again for new emails. In an email that was already sent, the picture can disappear; its link still opens the video. Vidzy does not report email opens or clicks.

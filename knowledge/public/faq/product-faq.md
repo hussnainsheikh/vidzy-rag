@@ -14,7 +14,7 @@ Yes. A lead form pauses the video and asks for an email, and optionally a name, 
 
 ## Can I customize the player?
 
-Yes. Branding presets set a template (Minimal, Modern or Bold), two colours, the control bar fill, the play button style and the CTA button style. Videos can also have a custom thumbnail, a logo watermark, image overlays and a live preview loop.
+Yes. Branding presets set a template (Minimal, Modern or Bold), two colours, the control bar's colour, fill and skin, the play button style and the CTA button style. Videos can also have a custom thumbnail, a logo watermark, image overlays and a live preview loop.
 
 ## Can I A/B test videos?
 
